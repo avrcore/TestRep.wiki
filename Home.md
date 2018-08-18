@@ -8,7 +8,7 @@
 | Tensile/Density Ratio (kn-m/kg) | 40      | **42** | 38     | | 55     | 75        | ?      | ?    |
 | Elongation at Yield (percent)   | 6%      | **140%** | 20%  | | 110%   | 46%       | 5%     | 300% |
 | Flexural Modulus (GPa)          | **4.0** | 2.1    | 2.1    | | 2.3    | 2.8       | 2.1    | 0.97 |
-| Flexural Strength (MPa)         | 80      | 77     | **97** | | 92     | 110       | ?      | 48   |
+| Flexural Strength (MPa)     5131    | 80      | 77     | **97** | | 92     | 110       | ?      | 48   |
 | Compressive Strength (MPa)      | 18      | **55** | 7.5    | | 86     | 73        | ?      | ?    |
 
 AM1800 is Taulman n-vent
