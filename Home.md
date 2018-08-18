@@ -1,3 +1,5 @@
+# Introduction
+
 | Propertyyy                        | PLA     | PETG   | ABS    | | PC     | Nylon 6,6 | AM1800 | PETT |
 |---------------------------------|---------|--------|--------|-|--------|-----------|--------|------|
 | Glass Transition (degrees C)    | 60      | 80     | 100    | | 150    | 70        | 70     | 68.2 |
@@ -14,7 +16,7 @@
 AM1800 is Taulman n-vent
 PETT is Taulman t-glase
 
-### Dummies Guide
+# Dummies Guide
 
 I am by no means a mechanical engineer and have only an armchair understanding of these properties.
 
