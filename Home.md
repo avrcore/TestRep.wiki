@@ -1,1 +1,1 @@
-[18650-Lipo-Batteries-Best-Practice](18650-Lipo-Batteries-Best-Practice)
+* [18650-Lipo-Batteries-Best-Practice](18650-Lipo-Batteries-Best-Practice)
