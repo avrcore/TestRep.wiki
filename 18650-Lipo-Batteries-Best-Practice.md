@@ -1,6 +1,6 @@
-#Best Practice
+# Best Practice
 
-##Discharging
+## Discharging
 * Max. C-Rate given from Datasheet
 * 1 Amps afterwards
 * Voltage Target of 2V/Cell
