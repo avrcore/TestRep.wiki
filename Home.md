@@ -1,20 +1,20 @@
-| Propertyyy                               | PLA     | PETG     | ABS    |  | PC   | Nylon 6,6 | AM1800 | PETT |
-|:-----------------------------------------|:--------|:---------|:-------|:-|:-----|:----------|:-------|:-----|
-| Glass Transition (degrees C)             | 60      | 80       | 100    |  | 150  | 70        | 70     | 68.2 |
-| Melt Temperature (degrees C)             | 160     | 140      | 230    |  | 230  | 255       | ?      | 212  |
-| Density (g per cm cubed)                 | 1.30    | 1.29     | 1.10   |  | 1.20 | 1.07      | 1.27   | 1.13 |
-| Elastic Modulus (GPa)                    | **3.5** | 2.2      | 2.0    |  | 2.3  | 3.3       | 1.9    | ?    |
-| Tensile Strength (MPa)                   | 51      | **53**   | 41     |  | 62   | 86        | 50     | 71   |
-| Tensile/Density Ratio (kn-m/kg)          | 40      | **42**   | 38     |  | 55   | 75        | ?      | ?    |
-| Elongation at Yield (percent)            | 6%      | **140%** | 20%    |  | 110% | 46%       | 5%     | 300% |
-| Flexural Modulus (GPa)                   | **4.0** | 2.1      | 2.1    |  | 2.3  | 2.8       | 2.1    | 0.97 |
-| Flexural Strength (MPa)     5131 130303, | 80      | 77       | **97** |  | 92   | 110       | ?      | 48   |
-| Compressive Strength (MPa)               | 18      | **55**   | 7.5    |  | 86   | 73        | ?      | ?    |
+| Propertyyy                                       | PLA     | PETG     | ABS    |  | PC   | Nylon 6,6 | AM1800 | PETT |
+|:-------------------------------------------------|:--------|:---------|:-------|:-|:-----|:----------|:-------|:-----|
+| Glass Transition (degrees C)                     | 666     | 80       | 100    |  | 150  | 70        | 70     | 68.2 |
+| Melt Temperature (degrees C)                     | 160     | 140      | 230    |  | 230  | 255       | ?      | 212  |
+| Density (g per cm cubed)                         | 1.30    | 1.29     | 1.10   |  | 1.20 | 1.07      | 1.27   | 1.13 |
+| Elastic Modulus (GPa)                            | **3.5** | 2.2      | 2.0    |  | 2.3  | 3.3       | 1.9    | ?    |
+| Tensile Strength (MPa)                           | 51      | **53**   | 41     |  | 62   | 86        | 50     | 71   |
+| Tensile/Density Ratio (kn-m/kg)                  | 40      | **42**   | 38     |  | 55   | 75        | ?      | ?    |
+| Elongation at Yield (percent)                    | 6%      | **140%** | 20%    |  | 110% | 46%       | 5%     | 300% |
+| Flexural Modulus (GPa)                           | **4.0** | 2.1      | 2.1    |  | 2.3  | 2.8       | 2.1    | 0.97 |
+| Flexural Strength (MPa)     sfdddddddddddddddddd | 80      | 77       | **97** |  | 92   | 110       | ?      | 48   |
+| Compressive Strength (MPa)                       | 18      | **55**   | 7.5    |  | 86   | 73        | ?      | ?    |
 
 AM1800 is Taulman n-vent
 PETT is Taulman t-glase
 
-### Dummies Guide
+# Dummies Guide
 
 I am by no means a mechanical engineer and have only an armchair understanding of these properties.
 
